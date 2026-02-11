@@ -134,10 +134,10 @@ body {
 }
 
 .news__list {
-    font-size: 20px;
+    font-size: 25px;
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    gap: 13px;
 }
 
 
@@ -213,7 +213,7 @@ body {
 
 .main__button {
     margin-top: 13px;
-    padding: 3px 18px 8px 18px;
+    padding: 3px 25px 8px 25px;
     background-color: var(--background-light);
     color: var(--text-dark);
     font-family: var(--additional-font);
@@ -294,13 +294,13 @@ body {
     }
 
     .section__button {
-        width: 100px;
-        padding: 3px 22px 8px 22px;
+        /* width: 100px; */
+        padding: 9px 37px 15px 37px;
         background-color: var(--button-dark-background);
         color: var(--text-light);
         font-family: var(--additional-font);
         font-weight: lighter;
-        font-size: 16px;
+        font-size: 18px;
         border: 1px solid var(--border-color);
         border-radius: 40px;
         cursor: pointer;
@@ -344,11 +344,19 @@ body {
         border-radius: 10px;
     }
 
-    .card__link {
+    .social__link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .card__info {
         color: var(--background-light);
         font-size: 60px;
         margin-top: 5px;
         /* background-color: var(--background-image); */
+        
     }
 
     .card__title {
@@ -409,17 +417,19 @@ body {
         font-family: var(--additional-font);
         font-size: 20px;
         font-weight: lighter;
-        margin-bottom: 15px;
+        margin-bottom: 10px;
     }
 
 .play {
     display: inline-block;
     width: 0;
     height: 0;
-    border-left: 0.6em solid currentColor;
-    border-top: 0.4em solid transparent;
-    border-bottom: 0.4em solid transparent;
-    margin-right: 10px;
+    border-left: 0.8em solid currentColor;
+    border-top: 0.6em solid transparent;
+    border-bottom: 0.6em solid transparent;
+    margin-right: 15px;
+    position: relative;
+    bottom: -4px;
 }
 
 .listen-btn {
@@ -488,8 +498,8 @@ body {
 .section__button.light-btn {
     background-color: var(--background-light);
     color: var(--text-dark);
-    width: 160px;
-    padding: 8px 22px 13px 22px;
+    /* width: 160px; */
+    padding: 8px 40px 13px 40px;
 
     box-shadow: 0 -4px 0 var(--button-shadow) inset,
     1px 2px 0 var(--background-dark);
@@ -498,7 +508,7 @@ body {
     /* margin: 0;
     position: relative;
     top: 20px; */
-    margin-bottom: -20px;
+    margin-bottom: -25px;
     margin-top: auto;
 }
 
@@ -550,7 +560,7 @@ body {
     margin-top: 16px;
     align-items: flex-start;
     font-family: var(--main-font);
-    font-size: 15px;
+    font-size: 17px;
     letter-spacing: -7%;
 }
 
@@ -576,7 +586,7 @@ body {
     row-gap: 10px;
     margin-top: 15px;
     font-family: var(--main-font);
-    font-size: 15px;
+    font-size: 17px;
     letter-spacing: -7%;
     align-items: flex-start;
 }
@@ -614,6 +624,12 @@ body {
 }
 
 .rights {
-    font-size: 18px;
+    font-size: 15px;
     margin-top: 30px;
+}
+
+.author__link {
+    font-style: italic;
+    border-bottom: 5px double var(--text-dark);
+    display: inline-block;
 }
