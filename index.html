@@ -189,7 +189,7 @@
             <a
               href="#0"
               class="section__button light-btn"
-              data-modal-target="#modal-sticks"
+              data-open-modal="modal-sticks"
               >view more...</a
             >
           </li>
@@ -214,7 +214,7 @@
             <a
               href="#0"
               class="section__button light-btn"
-              data-modal-target="#modal-hoodie"
+              data-open-modal="modal-hoodie"
               >view more...</a
             >
           </li>
@@ -279,80 +279,33 @@
 
     <!-- MODAL -->
 
-    <div class="modal-hidden">
-      <div
-        class="modal"
-        id="modal-sticks"
-        aria-hidden="true"
-        role="dialog"
-        aria-labelledby="modal-title-sticks"
-      >
-        <div class="modal__overlay"></div>
-        <div class="modal__content">
-          <button
-            class="modal__close"
-            aria-label="Close modal"
-            data-close-modal
-          >
-            &times;
-          </button>
+    <dialog class="modal" id="modal-sticks" aria-labelledby="modal-title-sticks">
+      <div class="modal__content">
+        <button class="modal__close" aria-label="Close modal" data-close-modal>&times;</button>
+        <h3 class="modal__title upcase" id="modal-title-sticks">Drum sticks with my autograph</h3>
+        <img src="Images/store1_modal.png" alt="Signed drumsticks" class="modal__img" />
+        <p class="modal__text">Limited edition signed drumsticks for true collectors. Each pair comes with certificate of authenticity. </p>
+        <p class="modal__price">$49.99</p>
+        <ul class="modal__ul">
+          <li>Professional hickory wood</li> <li>Personal signature</li> <li>Collector's box included</li> <li>Worldwide shipping</li>
+        </ul>
+        <a href="#0" class="modal__button">order</a>
+      </div>
+      </dialog>
 
-          <h3 class="modal__title upcase" id="modal-title-sticks">
-            Drum sticks with my autograph
-          </h3>
-          <img src="???" alt="???" class="modal__img" />
-          <p class="modal__text">
-            Limited edition signed drumsticks for true collectors. Each pair
-            comes with certificate of authenticity.
-          </p>
+      <dialog class="modal" id="modal-hoodie" aria-labelledby="modal-title-hoodie">
+        <div class="modal__content">
+          <button class="modal__close" aria-label="Close modal" data-close-modal >&times;</button>
+          <h3 class="modal__title upcase" id="modal-title-hoodie">Drummers' hoodie collection</h3>
+          <img src="Images/store3_modal.png" alt="Drummers' hoodie" class="modal__img" />
+          <p class="modal__text">Limited edition signed drumsticks for true collectors. Each pair comes with certificate of authenticity.</p>
           <p class="modal__price">$49.99</p>
           <ul class="modal__ul">
-            <li>Professional hickory wood</li>
-            <li>Personal signature</li>
-            <li>Collector's box included</li>
-            <li>Worldwide shipping</li>
-          </ul>
-          <a href="#0" class="section__button light modal__button">order</a>
+          <li>Premium cotton blend fabric</li> <li>Embroidered rhythm design</li> <li>Available in sizes S, M, L, XL</li> <li>Worldwide shipping</li>
+        </ul>
+          <a href="#0" class="modal__button">order</a>
         </div>
-      </div>
-
-      <div
-        class="modal"
-        id="modal-hoodie"
-        aria-hidden="true"
-        role="dialog"
-        aria-labelledby="modal-title-hoodie"
-      >
-        <div class="modal__overlay"></div>
-        <div class="modal__content">
-          <button
-            class="modal__close"
-            aria-label="Close modal"
-            data-close-modal
-          >
-            &times;
-          </button>
-          <h3 class="modal__title upcase" id="modal-title-hoodie">
-            Drummers' hoodie collection
-          </h3>
-          <img src="???" alt="???" class="modal__img" />
-          <p class="modal__text">
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci
-            accusantium ab quis tenetur excepturi dicta maxime numquam delectus
-            cumque quo expedita, labore inventore quod explicabo fuga,
-            voluptates, facilis tempore illo.
-          </p>
-          <p class="modal__price">$49.99</p>
-          <ul class="modal__ul">
-            <li>Premium cotton blend fabric</li>
-            <li>Embroidered rhythm design</li>
-            <li>Available in sizes S, M, L, XL</li>
-            <li>Worldwide shipping</li>
-          </ul>
-          <a href="#0" class="section__button light modal__button">order</a>
-        </div>
-      </div>
-    </div>
+    </dialog>
 
     <script src="scripts.js"></script>
   </body>
